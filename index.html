@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#f7f6f2" />
+  <meta name="description" content="진아아동발달연구소 동탄점 - 아이의 오늘을 이해하고, 내일의 성장을 함께 돕습니다." />
+  <title>진아아동발달연구소 동탄점</title>
+  <style>
+    :root{
+      --ink:#20302f; --muted:#61706e; --bg:#f7f6f2; --paper:#fff;
+      --mint:#a8d8c9; --mint2:#daf1e9; --peach:#f4c6a8; --peach2:#fff0e7;
+      --sky:#b9d9ef; --lav:#d6c8eb; --line:rgba(32,48,47,.10);
+      --shadow:0 18px 50px rgba(46,72,67,.12); --r:26px;
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-rounded,"Pretendard","Noto Sans KR",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55;overflow-x:hidden}
+    button,a{font:inherit} a{color:inherit;text-decoration:none} button{color:inherit}
+    .shell{max-width:1120px;margin:auto;padding:0 22px}.section{padding:86px 0}.eyebrow{font-size:.82rem;font-weight:800;letter-spacing:.12em;color:#568578;text-transform:uppercase}
+    .title{font-size:clamp(2rem,6vw,4.7rem);line-height:1.04;letter-spacing:-.055em;margin:.35em 0 .35em}.lead{font-size:clamp(1rem,2.5vw,1.28rem);color:var(--muted);max-width:720px}
+    .nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:50;width:min(94%,880px);display:flex;align-items:center;justify-content:space-between;padding:10px 12px 10px 18px;background:rgba(255,255,255,.78);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.8);border-radius:999px;box-shadow:0 8px 30px rgba(24,57,50,.10)}
+    .brand{display:flex;gap:9px;align-items:center;font-weight:900;letter-spacing:-.03em}.brand-dot{width:13px;height:13px;border-radius:50%;background:linear-gradient(135deg,var(--mint),var(--peach));box-shadow:10px 0 0 var(--sky),20px 0 0 var(--lav);margin-right:18px}
+    .navlinks{display:flex;gap:6px}.navlinks a{padding:9px 13px;border-radius:999px;font-size:.9rem;color:#53615f}.navlinks a:hover{background:#f2f6f4;color:var(--ink)}
+    .hero{min-height:100svh;display:grid;align-items:center;padding:116px 0 56px;position:relative;isolation:isolate}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(168,216,201,.42),transparent 33%),radial-gradient(circle at 85% 23%,rgba(244,198,168,.35),transparent 28%),radial-gradient(circle at 68% 80%,rgba(185,217,239,.34),transparent 30%);z-index:-2}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:42px;align-items:center}
+    .hero h1 span{display:inline-block;background:linear-gradient(100deg,#3f7868,#7f6fa9);-webkit-background-clip:text;background-clip:text;color:transparent}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:0 18px;border-radius:16px;border:1px solid var(--line);background:#fff;box-shadow:0 7px 20px rgba(32,48,47,.07);font-weight:800;cursor:pointer;transition:.2s transform,.2s box-shadow,.2s background}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(32,48,47,.12)}.btn.primary{background:var(--ink);color:#fff;border-color:var(--ink)}.btn.soft{background:rgba(255,255,255,.68)}
+    .micro{margin-top:18px;font-size:.88rem;color:#6d7977}.micro strong{color:#4f645f}
+    .garden{aspect-ratio:4/5;max-width:470px;margin:auto;position:relative;background:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.8);border-radius:42px;box-shadow:var(--shadow);overflow:hidden;backdrop-filter:blur(8px)}
+    .garden .sun{position:absolute;width:76px;height:76px;border-radius:50%;background:#f7d889;right:40px;top:42px;box-shadow:0 0 0 12px rgba(247,216,137,.18)}.hill{position:absolute;left:-12%;right:-12%;height:55%;bottom:-18%;border-radius:50% 50% 0 0;background:linear-gradient(#cce9df,#a8d8c9)}.hill.two{bottom:-31%;left:20%;right:-35%;height:54%;background:linear-gradient(#dbe7f5,#b9d9ef)}
+    .plant{position:absolute;left:50%;bottom:20%;width:170px;height:270px;transform:translateX(-50%)}.stem{position:absolute;width:10px;height:180px;border-radius:999px;background:#5d917d;left:80px;bottom:0;transform-origin:bottom;animation:sway 5s ease-in-out infinite}.leaf{position:absolute;width:66px;height:38px;background:#82bda7;border-radius:70% 5% 70% 5%;transform:rotate(15deg)}.l1{left:25px;bottom:92px}.l2{right:18px;bottom:130px;transform:scaleX(-1) rotate(10deg)}.flower{position:absolute;left:38px;top:5px;width:100px;height:100px;animation:float 4.6s ease-in-out infinite}.petal{position:absolute;width:44px;height:56px;background:#f4c6a8;border-radius:70% 70% 55% 55%;left:28px;top:2px;transform-origin:22px 48px}.petal:nth-child(2){transform:rotate(72deg)}.petal:nth-child(3){transform:rotate(144deg)}.petal:nth-child(4){transform:rotate(216deg)}.petal:nth-child(5){transform:rotate(288deg)}.center{position:absolute;width:42px;height:42px;border-radius:50%;background:#f6dc89;left:29px;top:31px;box-shadow:inset 0 0 0 6px rgba(255,255,255,.28)}
+    .spark{position:absolute;width:12px;height:12px;border-radius:50%;background:var(--lav);animation:blink 2.6s ease-in-out infinite}.s1{left:48px;top:105px}.s2{right:72px;top:155px;background:var(--peach);animation-delay:.8s}.s3{left:85px;bottom:82px;background:var(--sky);animation-delay:1.3s}.tag{position:absolute;padding:10px 14px;background:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.9);border-radius:18px;box-shadow:0 10px 26px rgba(32,48,47,.08);font-size:.9rem;font-weight:800}.tag.a{left:22px;top:28%}.tag.b{right:18px;bottom:26%}.tag.c{left:34px;bottom:8%}
+    @keyframes sway{50%{transform:rotate(2.8deg)}}@keyframes float{50%{transform:translateY(-8px) rotate(1.5deg)}}@keyframes blink{50%{transform:scale(1.8);opacity:.35}}
+    .ribbon{overflow:hidden;border-block:1px solid var(--line);background:rgba(255,255,255,.55)}.marquee{display:flex;width:max-content;animation:roll 24s linear infinite;padding:13px 0;font-weight:800;color:#56736b}.marquee span{padding:0 23px}.marquee i{font-style:normal;color:#a4927f}@keyframes roll{to{transform:translateX(-50%)}}
+    .intro-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:46px;align-items:start}.quote{position:sticky;top:110px;background:linear-gradient(145deg,#23423c,#315e53);color:#fff;border-radius:var(--r);padding:34px;box-shadow:var(--shadow)}.quote .big{font-size:3.2rem;line-height:1}.quote p{font-size:1.26rem;font-weight:700;letter-spacing:-.025em}.quote small{color:#cce1da}
+    .feature-list{display:grid;gap:14px}.feature{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 22px;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}.ico{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--mint2);font-size:1.25rem}.feature:nth-child(2) .ico{background:var(--peach2)}.feature:nth-child(3) .ico{background:#edf2fb}.feature h3{margin:0 0 5px;font-size:1.06rem}.feature p{margin:0;color:var(--muted);font-size:.94rem}
+    .programs{background:#eef4f1}.program-head{display:flex;align-items:end;justify-content:space-between;gap:22px}.tabs{display:flex;gap:8px;overflow:auto;padding:5px 0 10px;scrollbar-width:none}.tab{white-space:nowrap;border:1px solid var(--line);background:rgba(255,255,255,.72);padding:10px 14px;border-radius:999px;font-weight:800;cursor:pointer}.tab[aria-selected="true"]{background:var(--ink);color:white}.finder{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.choice-panel,.result-panel{background:white;border:1px solid var(--line);border-radius:var(--r);padding:26px;min-height:310px}.choice-panel h3,.result-panel h3{margin-top:0}.choice-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{padding:14px;border:1px solid var(--line);background:#fafcfb;border-radius:16px;text-align:left;cursor:pointer;font-weight:800;transition:.2s}.choice:hover,.choice.active{background:var(--mint2);border-color:#8fc9b6;transform:translateY(-1px)}.result-box{height:100%;display:flex;flex-direction:column;justify-content:center}.result-kicker{color:#568578;font-size:.84rem;font-weight:900;letter-spacing:.1em}.result-title{font-size:clamp(1.55rem,4vw,2.45rem);margin:8px 0;letter-spacing:-.04em}.result-copy{color:var(--muted)}.badge-row{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.badge{padding:7px 10px;border-radius:999px;background:#f2f5f3;font-size:.82rem;font-weight:800;color:#5b6d68}.disclaimer{margin:14px 0 0;color:#87908e;font-size:.78rem}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;min-height:210px;position:relative;overflow:hidden;transition:.25s transform,.25s box-shadow}.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}.card .num{font-weight:900;font-size:.8rem;color:#79978e}.card h3{font-size:1.25rem;margin:10px 0 7px}.card p{color:var(--muted);margin:0;font-size:.94rem}.card:after{content:"";position:absolute;width:90px;height:90px;border-radius:50%;right:-38px;bottom:-38px;background:var(--mint2)}.card:nth-child(2):after,.card:nth-child(5):after{background:var(--peach2)}.card:nth-child(3):after,.card:nth-child(6):after{background:#edf2fb}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}.step{border-top:3px solid #d5e7e0;padding-top:18px}.step b{display:block;font-size:.82rem;color:#709086;margin-bottom:6px}.step h3{margin:0 0 6px;font-size:1.05rem}.step p{margin:0;color:var(--muted);font-size:.9rem}
+    .seed{background:linear-gradient(145deg,#fff6ef,#f1f8f5);border:1px solid rgba(255,255,255,.8);border-radius:34px;padding:36px;display:grid;grid-template-columns:1fr .85fr;gap:30px;align-items:center;box-shadow:var(--shadow)}.seed-stage{min-height:280px;display:grid;place-items:center;position:relative}.seed-btn{width:178px;height:178px;border:none;border-radius:50%;background:radial-gradient(circle at 35% 28%,#fff,#f9d6be 33%,#dba682 90%);box-shadow:0 22px 46px rgba(147,102,72,.24),inset 0 -12px 20px rgba(133,84,53,.12);font-size:1.05rem;font-weight:900;cursor:pointer;transition:.3s}.seed-btn:hover{transform:scale(1.04)}.seed-btn.grown{background:radial-gradient(circle at 35% 28%,#fff,#d4eee5 32%,#8fc7b3 90%);transform:scale(.82)}.seed-note{text-align:center;color:#61706e;font-size:.88rem;margin-top:12px}.opening-interaction{min-height:100svh;display:grid;align-items:center;padding:108px 0 58px;position:relative;isolation:isolate}.opening-interaction:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 20%,rgba(244,198,168,.16),transparent 34%),radial-gradient(circle at 82% 78%,rgba(168,216,201,.18),transparent 34%);z-index:-1}.opening-interaction .seed{width:min(100%,980px);margin:auto;min-height:min(720px,calc(100svh - 166px));align-content:center}.opening-interaction .seed-btn{width:210px;height:210px;font-size:1.12rem}.opening-interaction .seed-stage{min-height:330px}
+    .location{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.loc-main,.loc-side{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}.loc-main{position:relative;overflow:hidden}.loc-main:before{content:"";position:absolute;inset:auto -15% -42% 34%;height:76%;background:radial-gradient(circle,var(--mint2),transparent 68%)}.address{font-size:clamp(1.35rem,4vw,2.1rem);font-weight:900;letter-spacing:-.04em;max-width:630px;position:relative}.loc-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px;position:relative}.loc-side{display:flex;flex-direction:column;justify-content:space-between;background:#243c37;color:white}.loc-side small{color:#bdd3cd}.tel{font-size:clamp(1.8rem,5vw,2.7rem);font-weight:900;letter-spacing:-.04em;margin:10px 0}.tel a{border-bottom:2px solid rgba(255,255,255,.24)}
+    footer{padding:32px 0 110px;color:#75807e;font-size:.84rem}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:24px}.source{max-width:720px}
+    .floatbar{position:fixed;bottom:calc(14px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:45;width:min(94%,620px);display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:8px;border-radius:22px;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);box-shadow:0 12px 34px rgba(27,50,45,.16);border:1px solid rgba(255,255,255,.85)}.floatbar a{height:48px;border-radius:15px;display:flex;align-items:center;justify-content:center;font-weight:900;background:#edf5f2}.floatbar a:last-child{background:var(--ink);color:#fff}
+    .toast{position:fixed;left:50%;bottom:88px;transform:translate(-50%,16px);background:#1f332e;color:#fff;padding:11px 15px;border-radius:999px;opacity:0;pointer-events:none;transition:.25s;z-index:60;font-size:.88rem}.toast.show{opacity:1;transform:translate(-50%,0)}
+    .reveal{opacity:0;transform:translateY(18px);transition:.7s ease}.reveal.on{opacity:1;transform:none}
+    @media(max-width:820px){.navlinks{display:none}.hero-grid,.intro-grid,.finder,.seed,.location{grid-template-columns:1fr}.hero{min-height:auto}.garden{max-width:390px}.quote{position:relative;top:auto}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.section{padding:68px 0}.program-head{display:block}}
+    @media(max-width:520px){.shell{padding:0 17px}.opening-interaction{padding:92px 0 34px;min-height:100svh}.opening-interaction .seed{min-height:calc(100svh - 126px);padding:28px 22px;align-content:space-between}.opening-interaction .seed-stage{min-height:300px}.opening-interaction .seed-btn{width:190px;height:190px}.nav{top:9px}.hero{padding-top:96px}.title{font-size:clamp(2.55rem,14vw,4.3rem)}.lead{font-size:1.02rem}.garden{border-radius:32px}.hero-actions .btn{flex:1 1 46%}.cards{grid-template-columns:1fr}.choice-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.seed{padding:26px 20px}.loc-main,.loc-side,.choice-panel,.result-panel{padding:22px}.floatbar{bottom:calc(8px + env(safe-area-inset-bottom))}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="주요 메뉴">
+    <a class="brand" href="#top"><span class="brand-dot" aria-hidden="true"></span>진아 · 동탄</a>
+    <div class="navlinks"><a href="#moment">성장 씨앗</a><a href="#about">소개</a><a href="#programs">프로그램</a><a href="#visit">오시는 길</a></div>
+  </nav>
+
+  <main id="top">
+
+    <section class="section opening-interaction" id="moment">
+      <div class="shell">
+        <div class="seed reveal">
+          <div><div class="eyebrow">A LITTLE MOMENT</div><h2 class="title" style="font-size:clamp(2rem,5vw,3.45rem)">오늘 아이에게<br>성장 씨앗 하나 🌱</h2><p class="lead" style="font-size:1rem">씨앗을 톡 눌러보세요. 짧은 응원 한 문장이 나타납니다.</p><p id="seedMessage" style="font-weight:900;font-size:1.1rem;min-height:2em">“천천히 해도 괜찮아. 오늘의 한 걸음도 멋져.”</p></div>
+          <div class="seed-stage"><div><button id="seedBtn" class="seed-btn" aria-label="성장 씨앗 눌러 응원 문구 보기">톡, 눌러주세요</button><div class="seed-note">누를 때마다 다른 응원이 피어납니다</div></div></div>
+        </div>
+      </div>
+    </section>
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">JINA CHILD DEVELOPMENT LAB · DONGTAN</div>
+          <h1 class="title">아이의 <span>오늘을 이해하고</span><br>내일의 성장을 함께.</h1>
+          <p class="lead">한 걸음이 느려 보여도, 아이마다 자라는 리듬은 다릅니다. 진아아동발달연구소 동탄점은 아이의 특성과 가족의 고민을 함께 살피며 필요한 지원을 찾아갑니다.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="tel:0313780721" aria-label="031-378-0721로 전화 상담">☎ 전화 상담</a>
+            <a class="btn soft" href="https://naver.me/FJHcz4pQ" target="_blank" rel="noopener">⌖ 네이버 지도</a>
+            <a class="btn soft" href="https://windul2.github.io/JinA_Lab/" target="_blank" rel="noopener">🌐 진아 Lab 바로가기</a>
+            <a class="btn soft" href="#programs">✦ 프로그램 보기</a>
+          </div>
+          <p class="micro"><strong>동탄신리천로 408</strong> · M메디컬프라자 7층 701호</p>
+        </div>
+        <div class="garden" aria-label="아이의 성장을 꽃이 자라는 모습으로 표현한 일러스트">
+          <div class="sun"></div><div class="hill"></div><div class="hill two"></div>
+          <div class="plant"><div class="stem"><span class="leaf l1"></span><span class="leaf l2"></span></div><div class="flower"><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="petal"></i><i class="center"></i></div></div>
+          <i class="spark s1"></i><i class="spark s2"></i><i class="spark s3"></i>
+          <div class="tag a">말하고 💬</div><div class="tag b">느끼고 🌿</div><div class="tag c">함께 자라요 ✨</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ribbon" aria-hidden="true"><div class="marquee"><span>언어</span><i>●</i><span>인지</span><i>●</i><span>놀이</span><i>●</i><span>감각통합</span><i>●</i><span>미술</span><i>●</i><span>또래관계</span><i>●</i><span>언어</span><i>●</i><span>인지</span><i>●</i><span>놀이</span><i>●</i><span>감각통합</span><i>●</i><span>미술</span><i>●</i><span>또래관계</span><i>●</i></div></div>
+
+    <section class="section" id="about">
+      <div class="shell intro-grid">
+        <aside class="quote reveal"><div class="big">“</div><p>아이의 행동만 보지 않고,<br>그 행동이 전하는 이야기를 함께 봅니다.</p><small>진아아동발달연구소 동탄점</small></aside>
+        <div>
+          <div class="eyebrow">A PLACE TO GROW</div>
+          <h2 class="title" style="font-size:clamp(2rem,5vw,3.6rem)">성장을 위한 공간은<br>편안함에서 시작됩니다.</h2>
+          <div class="feature-list">
+            <article class="feature reveal"><div class="ico">◌</div><div><h3>아이의 개별 특성을 존중</h3><p>같은 고민도 아이마다 이유와 필요한 접근이 다를 수 있어, 상담 목표를 바탕으로 방향을 함께 찾아갑니다.</p></div></article>
+            <article class="feature reveal"><div class="ico">♡</div><div><h3>가족과 함께하는 과정</h3><p>센터 안에서의 시간뿐 아니라 일상에서 이어질 수 있도록 보호자와의 소통도 중요하게 생각합니다.</p></div></article>
+            <article class="feature reveal"><div class="ico">↗</div><div><h3>작은 변화를 소중하게</h3><p>한 번의 큰 변화보다 아이가 자기 속도로 쌓아가는 작은 시도와 성취를 함께 응원합니다.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section programs" id="programs">
+      <div class="shell">
+        <div class="program-head">
+          <div><div class="eyebrow">INTERACTIVE GUIDE</div><h2 class="title" style="font-size:clamp(2rem,5vw,3.6rem)">어떤 도움을 찾고 계신가요?</h2></div>
+          <p class="lead" style="font-size:.95rem;max-width:420px">고민에 가까운 항목을 눌러보세요. 관련해서 상담할 수 있는 영역을 가볍게 안내해드립니다.</p>
+        </div>
+        <div class="finder reveal">
+          <div class="choice-panel">
+            <h3>요즘 이런 부분이 궁금해요</h3>
+            <div class="choice-grid" id="choices">
+              <button class="choice active" data-key="language">💬 말·의사소통</button>
+              <button class="choice" data-key="play">🧸 놀이·정서</button>
+              <button class="choice" data-key="sensory">🌿 감각·움직임</button>
+              <button class="choice" data-key="cognition">🧩 인지·학습</button>
+              <button class="choice" data-key="social">🤝 또래관계</button>
+              <button class="choice" data-key="art">🎨 표현·미술</button>
+            </div>
+            <p class="disclaimer">※ 이 선택은 진단이 아닌 프로그램 탐색용 안내입니다. 실제 프로그램은 상담 후 안내됩니다.</p>
+          </div>
+          <div class="result-panel" aria-live="polite"><div class="result-box"><div class="result-kicker">함께 살펴볼 수 있는 영역</div><div class="result-title" id="resultTitle">언어 · 의사소통</div><div class="result-copy" id="resultCopy">표현과 이해, 상호작용 등 말과 의사소통에서 느끼는 고민을 상담해볼 수 있습니다.</div><div class="badge-row" id="badges"><span class="badge">언어</span><span class="badge">상호작용</span><span class="badge">보호자 상담</span></div></div></div>
+        </div>
+
+        <div class="tabs" aria-label="프로그램 영역 빠른 보기" style="margin-top:36px"><button class="tab" aria-selected="true">전체 프로그램</button></div>
+        <div class="cards">
+          <article class="card reveal"><div class="num">01</div><h3>언어</h3><p>말과 언어 이해·표현, 의사소통과 상호작용에 관한 지원을 상담합니다.</p></article>
+          <article class="card reveal"><div class="num">02</div><h3>인지</h3><p>주의, 문제해결, 학습에 필요한 기초 인지 영역을 아이의 특성에 맞게 살펴봅니다.</p></article>
+          <article class="card reveal"><div class="num">03</div><h3>놀이</h3><p>놀이를 매개로 감정 표현과 관계 경험, 자기조절을 자연스럽게 탐색합니다.</p></article>
+          <article class="card reveal"><div class="num">04</div><h3>감각통합</h3><p>감각 정보와 움직임을 경험하고 조절하는 과정에서 필요한 지원을 살펴봅니다.</p></article>
+          <article class="card reveal"><div class="num">05</div><h3>미술</h3><p>그림과 만들기 등 비언어적 표현을 통해 정서와 자기표현을 돕는 방향을 탐색합니다.</p></article>
+          <article class="card reveal"><div class="num">06</div><h3>또래관계</h3><p>또래와의 소통, 관계 맺기, 사회적 상황에서의 경험을 함께 살펴봅니다.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="eyebrow">HOW IT FLOWS</div><h2 class="title" style="font-size:clamp(2rem,5vw,3.6rem)">처음 방문도 어렵지 않게.</h2>
+        <div class="steps">
+          <div class="step reveal"><b>STEP 01</b><h3>문의</h3><p>전화로 현재 고민과 상담 희망 내용을 간단히 알려주세요.</p></div>
+          <div class="step reveal"><b>STEP 02</b><h3>상담</h3><p>아이와 가족의 상황, 기대하는 목표를 함께 확인합니다.</p></div>
+          <div class="step reveal"><b>STEP 03</b><h3>방향 설정</h3><p>필요에 따라 적절한 프로그램과 진행 방향을 안내합니다.</p></div>
+          <div class="step reveal"><b>STEP 04</b><h3>함께 성장</h3><p>과정 속 작은 변화와 일상에서의 경험을 꾸준히 연결합니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visit">
+      <div class="shell location">
+        <div class="loc-main reveal"><div class="eyebrow">VISIT JINA · DONGTAN</div><h2 class="title" style="font-size:clamp(2rem,5vw,3.7rem)">가까운 곳에서<br>편하게 만나요.</h2><div class="address">경기 화성시 동탄구 동탄신리천로 408<br>M메디컬프라자 7층 701호</div><div class="loc-actions"><a class="btn primary" href="https://naver.me/FJHcz4pQ" target="_blank" rel="noopener">⌖ 네이버 지도 열기</a><button class="btn" id="copyAddress">주소 복사</button></div></div>
+        <aside class="loc-side reveal"><div><small>상담 및 문의</small><div class="tel"><a href="tel:0313780721">031-378-0721</a></div><p style="margin:0;color:#d4e1dd">방문 전 전화로 상담 가능 시간과 프로그램을 확인해 주세요.</p></div><a class="btn" href="tel:0313780721" style="margin-top:26px;background:white;color:#243c37;border-color:white">지금 전화하기 →</a></aside>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="shell footer-row"><div><strong style="color:#52615e">진아아동발달연구소 동탄점</strong><br>경기 화성시 동탄구 동탄신리천로 408 M메디컬프라자 7층 701호<br>031-378-0721</div><div class="source">본 페이지의 프로그램 탐색 기능은 일반적인 안내를 위한 인터랙션이며 의료적 진단을 제공하지 않습니다. 자세한 이용 내용과 일정은 센터에 직접 문의해 주세요.</div></div></footer>
+
+  <div class="floatbar" aria-label="빠른 문의"><a href="https://naver.me/FJHcz4pQ" target="_blank" rel="noopener">⌖ 위치 보기</a><a href="tel:0313780721">☎ 전화 상담</a></div>
+  <div class="toast" id="toast">주소를 복사했습니다.</div>
+
+  <script>
+    const info={
+      language:{title:'언어 · 의사소통',copy:'표현과 이해, 상호작용 등 말과 의사소통에서 느끼는 고민을 상담해볼 수 있습니다.',badges:['언어','상호작용','보호자 상담']},
+      play:{title:'놀이 · 정서',copy:'놀이 속 감정 표현, 관계 경험, 자기조절과 관련된 모습을 함께 살펴볼 수 있습니다.',badges:['놀이','정서','관계 경험']},
+      sensory:{title:'감각 · 움직임',copy:'감각 정보와 움직임을 받아들이고 조절하는 과정에서 느끼는 어려움을 상담해볼 수 있습니다.',badges:['감각통합','움직임','자기조절']},
+      cognition:{title:'인지 · 학습 기초',copy:'주의, 문제해결, 과제 이해 등 학습에 연결되는 기초 인지 영역을 함께 살펴볼 수 있습니다.',badges:['인지','주의','문제해결']},
+      social:{title:'또래 · 사회적 관계',copy:'친구에게 다가가기, 대화 이어가기, 함께 활동하기 등 또래 관계에서의 경험을 살펴볼 수 있습니다.',badges:['또래관계','사회적 소통','상호작용']},
+      art:{title:'표현 · 미술 활동',copy:'말로 설명하기 어려운 감정과 경험을 그림과 만들기 등 다양한 표현 활동을 통해 탐색할 수 있습니다.',badges:['미술','자기표현','정서']}
+    };
+    document.getElementById('choices').addEventListener('click',e=>{
+      const b=e.target.closest('.choice'); if(!b)return;
+      document.querySelectorAll('.choice').forEach(x=>x.classList.remove('active')); b.classList.add('active');
+      const d=info[b.dataset.key]; document.getElementById('resultTitle').textContent=d.title; document.getElementById('resultCopy').textContent=d.copy;
+      document.getElementById('badges').innerHTML=d.badges.map(x=>`<span class="badge">${x}</span>`).join('');
+    });
+    const msgs=['“천천히 해도 괜찮아. 오늘의 한 걸음도 멋져.”','“네가 표현하려는 마음을 기다려줄게.”','“조금 어려워도 다시 해보는 힘이 자라고 있어.”','“오늘의 작은 시도가 내일의 자신감이 될 거야.”','“너만의 속도로 자라는 모습을 늘 응원해.”'];
+    let mi=0; document.getElementById('seedBtn').addEventListener('click',function(){mi=(mi+1)%msgs.length;document.getElementById('seedMessage').textContent=msgs[mi];this.classList.toggle('grown');this.textContent=this.classList.contains('grown')?'🌱 피어났어요':'한 번 더 톡';});
+    const toast=document.getElementById('toast'); document.getElementById('copyAddress').addEventListener('click',async()=>{const t='경기 화성시 동탄구 동탄신리천로 408 M메디컬프라자 7층 701호';try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}toast.classList.add('show');setTimeout(()=>toast.classList.remove('show'),1700)});
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.12});document.querySelectorAll('.reveal').forEach(x=>io.observe(x));
+  </script>
+</body>
+</html>
